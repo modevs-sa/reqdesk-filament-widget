@@ -5,7 +5,7 @@ This guide gets you from `composer require` to a working, authenticated widget i
 ## 1. Install the package
 
 ```bash
-composer require dits-sa/reqdesk-filament-widget
+composer require modevs/reqdesk-filament-widget
 ```
 
 ## 2. Run the installer

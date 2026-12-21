@@ -1,6 +1,6 @@
 # Changelog
 
-All notable changes to `dits-sa/reqdesk-filament-widget` will be documented in this file.
+All notable changes to `modevs/reqdesk-filament-widget` will be documented in this file.
 
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
@@ -133,13 +133,13 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 
-- **`script_url_default` moved to `cdn.reqdesk.support` and bumped to widget 1.2.22.** The previous URL on `cdn.reqdesk.mod-sol-sa.com` is being retired in favour of the product-owned `reqdesk.support` apex. The 1.2.22 widget bundle also fixes a critical regression where the IIFE distribution shipped with `ofetch` externalised — every consumer of v1.2.20 / v1.2.21 saw `Uncaught ReferenceError: ofetch is not defined` and `window.ReqdeskWidget` never registered. Old pin URLs (`mod-sol-sa.com` host or 1.2.20 / 1.2.21 versions) keep working until the old domain is unwired in Dokploy, so consumers have time to upgrade. The override chain (`REQDESK_SCRIPT_URL` env → `reqdesk-widget.script_url` config → `ReqdeskWidgetSettings::$script_url`) is unchanged.
+- **`script_url_default` moved to `cdn.reqdesk.support` and bumped to widget 1.2.22.** The previous CDN host is retired in favour of the product-owned `reqdesk.support` apex. The 1.2.22 widget bundle also fixes a critical regression where the IIFE distribution shipped with `ofetch` externalised — every consumer of v1.2.20 / v1.2.21 saw `Uncaught ReferenceError: ofetch is not defined` and `window.ReqdeskWidget` never registered. Pinned URLs on the previous host or for 1.2.20 / 1.2.21 keep working for a transition period, so consumers have time to upgrade. The override chain (`REQDESK_SCRIPT_URL` env → `reqdesk-widget.script_url` config → `ReqdeskWidgetSettings::$script_url`) is unchanged.
 
 ## [1.3.3] - 2026-04-25
 
 ### Changed
 
-- **`script_url_default` now points at the Reqdesk-owned CDN** (`https://cdn.reqdesk.mod-sol-sa.com/widget/1.2.20/index.iife.js`) instead of `unpkg.com`. Consumers on the default start loading the widget from infrastructure Reqdesk controls end-to-end — no more executable JavaScript from a third-party origin in authenticated admin sessions. The explicit override chain (`REQDESK_SCRIPT_URL` env → `reqdesk-widget.script_url` config → `ReqdeskWidgetSettings::$script_url`) is unchanged, so anyone pinning a version or self-hosting the bundle is unaffected. See `docs/guides/cdn-dokploy.md` in the main Reqdesk repo for the CDN architecture + deployment runbook.
+- **`script_url_default` now points at the Reqdesk-owned CDN** (widget 1.2.20) instead of `unpkg.com`. Consumers on the default start loading the widget from infrastructure Reqdesk controls end-to-end — no more executable JavaScript from a third-party origin in authenticated admin sessions. The explicit override chain (`REQDESK_SCRIPT_URL` env → `reqdesk-widget.script_url` config → `ReqdeskWidgetSettings::$script_url`) is unchanged, so anyone pinning a version or self-hosting the bundle is unaffected. See `docs/guides/cdn-dokploy.md` in the main Reqdesk repo for the CDN architecture + deployment runbook.
 
 ## [1.3.2] - 2026-04-24
 

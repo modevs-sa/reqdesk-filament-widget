@@ -1,8 +1,8 @@
 # Reqdesk Filament widget
 
-[![Latest Version on Packagist](https://img.shields.io/packagist/v/dits-sa/reqdesk-filament-widget.svg?style=flat-square)](https://packagist.org/packages/dits-sa/reqdesk-filament-widget)
-[![Total Downloads](https://img.shields.io/packagist/dt/dits-sa/reqdesk-filament-widget.svg?style=flat-square)](https://packagist.org/packages/dits-sa/reqdesk-filament-widget)
-[![License](https://img.shields.io/packagist/l/dits-sa/reqdesk-filament-widget.svg?style=flat-square)](LICENSE.md)
+[![Latest Version on Packagist](https://img.shields.io/packagist/v/modevs/reqdesk-filament-widget.svg?style=flat-square)](https://packagist.org/packages/modevs/reqdesk-filament-widget)
+[![Total Downloads](https://img.shields.io/packagist/dt/modevs/reqdesk-filament-widget.svg?style=flat-square)](https://packagist.org/packages/modevs/reqdesk-filament-widget)
+[![License](https://img.shields.io/packagist/l/modevs/reqdesk-filament-widget.svg?style=flat-square)](LICENSE.md)
 
 Drop the Reqdesk support widget into any Filament v4 or v5 panel, configure every option from a native settings page, and HMAC-sign authenticated Laravel users so they never see a second login.
 
@@ -63,7 +63,7 @@ requires Laravel 11.28+.
 ## Installation at a glance
 
 ```bash
-composer require dits-sa/reqdesk-filament-widget
+composer require modevs/reqdesk-filament-widget
 php artisan reqdesk-widget:install
 ```
 
