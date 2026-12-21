@@ -1,5 +1,5 @@
 {
-    "name": "dits-sa/reqdesk-filament-widget",
+    "name": "modevs/reqdesk-filament-widget",
     "description": "Production-ready Filament v4/v5 plugin for the Reqdesk support widget — inject, configure and HMAC-sign the widget from inside your Filament panel.",
     "keywords": [
         "reqdesk",

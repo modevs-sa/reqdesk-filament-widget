@@ -11,7 +11,7 @@ Versioning policy:
 ## Upgrading in general
 
 ```bash
-composer update dits-sa/reqdesk-filament-widget
+composer update modevs/reqdesk-filament-widget
 php artisan migrate         # only if a new migration ships
 php artisan reqdesk-widget:doctor
 ```
@@ -35,14 +35,14 @@ code changes are required on the host-app side; the widening is in
 If your host app is still on Filament v4 and Laravel 11.28+:
 
 ```bash
-composer require dits-sa/reqdesk-filament-widget:^1.1
+composer require modevs/reqdesk-filament-widget:^1.1
 ```
 
 If you are upgrading the host app from Filament v4 to v5, bump both in one
 step:
 
 ```bash
-composer require dits-sa/reqdesk-filament-widget:^1.1 filament/filament:^5.0 -W
+composer require modevs/reqdesk-filament-widget:^1.1 filament/filament:^5.0 -W
 php artisan reqdesk-widget:doctor
 ```
 

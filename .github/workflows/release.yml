@@ -47,4 +47,4 @@ jobs:
           curl -sSf -XPOST \
             -H 'content-type:application/json' \
             "https://packagist.org/api/update-package?username=${PACKAGIST_USER}&apiToken=${PACKAGIST_TOKEN}" \
-            -d '{"repository":{"url":"https://packagist.org/packages/dits-sa/reqdesk-filament-widget"}}'
+            -d '{"repository":{"url":"https://packagist.org/packages/modevs/reqdesk-filament-widget"}}'

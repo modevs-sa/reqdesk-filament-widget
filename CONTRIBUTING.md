@@ -21,7 +21,7 @@ mkdir -p sandbox && cd sandbox
 composer create-project laravel/laravel . ^12
 composer require filament/filament:^4
 composer config repositories.local path ../ '--'
-composer require dits-sa/reqdesk-filament-widget:@dev
+composer require modevs/reqdesk-filament-widget:@dev
 php artisan reqdesk-widget:install
 php artisan serve
 ```

@@ -134,5 +134,5 @@ Check your browser's CSP console warnings. See [`04-security.md`](04-security.md
 ## Still stuck
 
 1. Re-run `php artisan reqdesk-widget:doctor --skip-ping` and paste the output into an issue.
-2. Include PHP version, Laravel version, Filament version, and plugin version (`composer show dits-sa/reqdesk-filament-widget`).
+2. Include PHP version, Laravel version, Filament version, and plugin version (`composer show modevs/reqdesk-filament-widget`).
 3. Open an issue at https://github.com/modevs-sa/reqdesk-filament-widget/issues.
